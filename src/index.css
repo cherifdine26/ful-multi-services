@@ -1,0 +1,13 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { --nuit:#102B43; --or:#C8A45D; }
+html,body { background:#F3F5F7; color:#243342; -webkit-tap-highlight-color:transparent; }
+body { padding-top:env(safe-area-inset-top); }
+@layer components {
+  .card { @apply bg-white rounded-2xl shadow-sm border border-black/5 p-4; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 font-semibold min-h-[48px] bg-nuit text-white active:opacity-80 disabled:opacity-50; }
+  .btn-or { @apply btn bg-or text-nuit; }
+  .btn-ghost { @apply btn bg-white text-nuit border border-nuit/20; }
+  .input { @apply w-full rounded-xl border border-black/15 bg-white px-4 py-3 min-h-[48px] text-base focus:outline-none focus:ring-2 focus:ring-or; }
+  .label { @apply block text-sm font-medium mb-1; }
+  .badge { @apply inline-block rounded-full px-3 py-1 text-xs font-semibold bg-or/20 text-nuit; }
+}
